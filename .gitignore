@@ -1,0 +1,10 @@
+temp/
+wandb/
+.conda/
+output/
+*.pyc
+
+*.pth
+venv/
+requirements-dev.txt
+.vscode/
